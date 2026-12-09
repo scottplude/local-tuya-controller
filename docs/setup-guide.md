@@ -74,7 +74,7 @@ Install Git for Windows from https://git-scm.com/download/win.
 Clone the repository:
 
 ```powershell
-git clone https://github.com/YOUR-USERNAME/local-tuya-controller.git
+git clone https://github.com/scottplude/local-tuya-controller.git
 cd local-tuya-controller
 ```
 
