@@ -78,8 +78,6 @@ git clone https://github.com/scottplude/local-tuya-controller.git
 cd local-tuya-controller
 ```
 
-Replace `YOUR-USERNAME` with your GitHub username. Alternatively, download the repository ZIP from GitHub and extract it.
-
 Create and activate a virtual environment:
 
 ```powershell
