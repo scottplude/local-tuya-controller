@@ -1,0 +1,30 @@
+{
+    "host": "0.0.0.0",
+    "port": 5000,
+    "timezone": "America/Los_Angeles",
+    "solar_location": {
+        "name": "Anaheim",
+        "region": "California",
+        "latitude": 33.8121,
+        "longitude": -117.919
+    },
+    "devices": {
+        "Office": {
+            "id": "REPLACE_WITH_DEVICE_ID",
+            "ip": "192.168.1.100",
+            "key": "REPLACE_WITH_LOCAL_KEY",
+            "type": "outlet",
+            "version": 3.5,
+            "power_dp": "1"
+        },
+        "Garage": {
+            "id": "REPLACE_WITH_DEVICE_ID",
+            "ip": "192.168.1.101",
+            "key": "REPLACE_WITH_LOCAL_KEY",
+            "type": "bulb",
+            "version": 3.5,
+            "power_dp": "20",
+            "schedule": "sunset_on_sunrise_off"
+        }
+    }
+}
